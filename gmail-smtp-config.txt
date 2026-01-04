@@ -1,0 +1,29 @@
+# Konfigurasi Gmail SMTP untuk Laravel
+# Salin dan tempel ke file .env Anda
+
+MAIL_MAILER=smtp
+MAIL_HOST=smtp.gmail.com
+MAIL_PORT=587
+MAIL_USERNAME=staym1106@gmail.com
+MAIL_PASSWORD=onam voct ouht ffpc
+MAIL_ENCRYPTION=tls
+MAIL_FROM_ADDRESS=staym1106@gmail.com
+MAIL_FROM_NAME="Web Kursus"
+
+# Instruksi Setup:
+1. Pastikan akun Gmail Anda sudah mengaktifkan 2-Factor Authentication (2FA)
+2. Buat App Password di Google Account:
+   - Pergi ke https://myaccount.google.com/security
+   - Klik "2-Step Verification"
+   - Scroll ke bawah, klik "App passwords"
+   - Pilih "Mail" dan "Other (custom name)"
+   - Masukkan nama aplikasi, misal "Laravel App"
+   - Copy password yang dihasilkan (16 karakter tanpa spasi)
+3. Ganti 'your-gmail@gmail.com' dengan email Gmail Anda
+4. Ganti 'your-app-password' dengan password aplikasi yang dihasilkan
+5. Restart server Laravel Anda
+
+# Catatan:
+- Jangan gunakan password Gmail biasa, gunakan App Password
+- Jika masih error, pastikan firewall tidak memblokir port 587
+- Untuk testing, Anda bisa menggunakan Mailtrap.io yang gratis

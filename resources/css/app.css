@@ -1,0 +1,106 @@
+body {
+    font-family: 'Poppins', sans-serif;
+    background-color: #E3F2FD;
+    color: #2C3E50;
+    line-height: 1.6;
+}
+
+.navbar {
+    background-color: #fff !important;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+    padding: 15px 0;
+}
+
+.navbar a {
+    color: #2C3E50 !important;
+    font-weight: 600;
+    transition: all 0.3s ease;
+}
+
+.navbar a:hover {
+    color: #388E3C !important;
+}
+
+.home {
+    background: linear-gradient(135deg, #a8edea 0%, #fed6e3 100%);
+    padding: 80px 0;
+}
+
+.home_text h1,
+.home_text h2 {
+    font-weight: 700;
+    font-size: 2.8rem;
+    color: #064420;
+}
+
+.home_btns .btn-primary {
+    background-color: #388E3C;
+    border-radius: 30px;
+    padding: 12px 30px;
+    font-weight: 700;
+    transition: background-color 0.3s ease;
+}
+.home_btns .btn-primary:hover {
+    background-color: #2E7D32;
+}
+
+.features_item {
+    background-color: #fff;
+    border-radius: 15px;
+    padding: 30px;
+    box-shadow: 0 6px 15px rgba(0,0,0,0.1);
+    margin-bottom: 20px;
+    transition: transform 0.3s ease;
+}
+.features_item:hover {
+    transform: translateY(-10px);
+}
+
+.features_item .f_item_icon i {
+    font-size: 40px;
+    color: #388E3C;
+    background-color: #e6f2e6;
+    padding: 15px;
+    border-radius: 50%;
+    margin-bottom: 15px;
+}
+
+.business_item ul li {
+    list-style: none;
+    font-weight: 600;
+    margin-bottom: 10px;
+    position: relative;
+    padding-left: 30px; 
+    color: #064420;
+}
+.business_item ul li::before {
+    content: "\f058"; /* FontAwesome check */
+    font-family: FontAwesome;
+    position: absolute;
+    left: 0;
+    top: 2px;
+    color: #388E3C;
+    font-size: 16px;
+}
+
+.contact-item {
+    background-color: #fff;
+    border-radius: 15px;
+    padding: 25px;
+    box-shadow: 0 6px 12px rgba(0,0,0,0.1);
+    transition: box-shadow 0.3s ease;
+    text-align: center;
+}
+.contact-item:hover {
+    box-shadow: 0 8px 20px rgba(56,142,60,0.3);
+}
+
+.contact-item .icon-wrapper {
+    width: 70px !important;
+    height: 70px !important;
+}
+
+.map iframe {
+    border-radius: 20px;
+    box-shadow: 0 6px 15px rgba(0,0,0,0.1);
+}

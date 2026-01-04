@@ -1,0 +1,121 @@
+Custom tab styling
+
+#reportTabs .nav-link {
+    color: #6c757d; 
+    background-color: transparent;
+    border: none;
+    border-radius: 10px 10px 0 0;
+    padding: 12px 20px;
+    font-weight: 500;
+    transition: all 0.3s ease;
+    position: relative;
+}
+
+/* Hover effect for all tabs */
+#reportTabs .nav-link:hover {
+    color: #5d67d3; 
+    background-color: #f8f9fa;
+}
+
+/* Styling for active tab */
+#reportTabs .nav-link.active {
+    color: #23272c !important;
+    background-color: #e7f3ff !important; /* Light blue background for active tab */
+    box-shadow: none !important;
+    transform: none !important;
+    border-bottom: none !important;
+}
+
+/* Indicator under active tab */
+#reportTabs .nav-link.active::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 30px;
+    height: 3px;
+    background-color: #291f21; 
+    border-radius: 2px;
+}
+
+/* For icon transition effect in active tab */
+#reportTabs .nav-link i {
+    transition: transform 0.3s ease;
+}
+
+#reportTabs .nav-link.active i {
+    transform: scale(1.1);
+}
+
+/* Tab content styling */
+.tab-pane {
+    animation: fadeIn 0.3s ease-in-out;
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(10px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Compact summary cards - wider and shorter */
+.summary-card {
+    min-height: 80px;
+    max-height: 90px;
+    border-radius: 10px;
+}
+
+.summary-card .card-body {
+    padding: 0.75rem;
+}
+
+.summary-card h5 {
+    font-size: 1.1rem;
+    margin-bottom: 0.25rem;
+}
+
+.summary-card .text-xs {
+    font-size: 0.7rem;
+}
+
+.filter-section-inline {
+    background: #f8f9fa;
+    border-radius: 10px;
+    padding: 0.5rem 1rem;
+    margin-bottom: 1.5rem;
+    float: left; /* Pastikan filter berada di kiri */
+    margin-right: 1rem; /* Menambahkan margin kanan agar lebih rapi */
+}
+
+/* Menjaga agar layout tetap responsif */
+.card-header {
+    display: flex;
+    justify-content: space-between; /* Tombol PDF di kanan, filter di kiri */
+    align-items: center;
+}
+
+.filter-section-inline .form-select {
+    font-size: 0.875rem;
+    padding: 0.375rem 0.75rem;
+}
+
+/* Filter info */
+#filter-info {
+    border-radius: 10px;
+    font-size: 0.875rem;
+}
+
+/* Clear float */
+.tabs-with-filter::after {
+    content: "";
+    display: table;
+    clear: both;
+}
+

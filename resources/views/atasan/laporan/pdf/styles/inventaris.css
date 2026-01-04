@@ -1,0 +1,41 @@
+table {
+    font-size: 0.7rem;
+}
+
+.col-no {
+    width: 25px;
+    max-width: 25px;
+    min-width: 25px;
+}
+
+.col-nama {
+    width: 90px;
+}
+
+.col-kategori {
+    width: 65px;
+}
+
+.col-jumlah {
+    width: 35px;
+}
+
+.col-kondisi {
+    width: 50px;
+}
+
+.col-status {
+    width: 60px;
+}
+
+.col-tanggal {
+    width: 65px;
+}
+
+.col-spesifikasi {
+    width: auto;
+}
+
+.col-keterangan {
+    width: auto;
+}

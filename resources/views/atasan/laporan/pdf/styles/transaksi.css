@@ -1,0 +1,57 @@
+table {
+    font-size: 0.75rem;
+}
+
+.col-no {
+    width: 25px;
+    max-width: 25px;
+    min-width: 25px;
+}
+
+.col-tanggal {
+    width: 70px;
+}
+
+.col-jenis {
+    width: 75px;
+}
+
+.col-kategori {
+    width: 80px;
+}
+
+.col-nominal {
+    width: 100px;
+}
+
+.col-deskripsi {
+    width: auto;
+}
+
+.summary-container {
+    width: 100%;
+    margin-top: 20px;
+}
+
+.summary-table {
+    width: 320px;
+    margin-left: auto;
+    border: none;
+}
+
+.summary-table td {
+    border: none;
+    padding: 5px 10px;
+    font-weight: bold;
+    font-size: 0.85rem;
+}
+
+.summary-label {
+    text-align: right;
+    padding-right: 15px;
+}
+
+.summary-value {
+    text-align: right;
+    min-width: 140px;
+}

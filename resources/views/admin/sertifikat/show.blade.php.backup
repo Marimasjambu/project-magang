@@ -1,0 +1,24 @@
+@extends('layouts.app')
+
+@section('content')
+    <div class="container bg-light border p-4 shadow">
+        <h1 class="h4 mb-3 text-center">Detail Sertifikat</h1>
+
+        <div class="row">
+            <div class="col-md-6">
+                <p><strong>NIS:</strong> {{ $sertifikat->siswa ? $sertifikat->siswa->nis : '-' }}</p>
+                <p><strong>Nama:</strong> {{ $sertifikat->siswa->pendaftaran ? $sertifikat->siswa->pendaftaran->nama : '-' }}</p>
+                <p><strong>Kursus:</strong> {{ $sertifikat->siswa->pendaftaran ? $sertifikat->siswa->pendaftaran->kursus->nama_kursus : '-' }}</p>
+            </div>
+            <div class="col-md-6">
+                <p><strong>Jenis Paket:</strong> {{ $sertifikat->siswa->pendaftaran ? $sertifikat->siswa->pendaftaran->paket->jenis_paket : '-' }}</p>
+                <p><strong>No Hp:</strong> {{ $sertifikat->siswa->pendaftaran ? $sertifikat->siswa->pendaftaran->no_hp : '-' }}</p>
+                <p><strong>No Sertifikat:</strong> {{ $sertifikat->no_sertif }}</p>
+                <p><strong>Status:</strong> {{ ucfirst($sertifikat->status) }}</p>
+            </div>
+        </div>
+
+        <a href="{{ route('admin.sertifikat.index') }}" class="btn btn-secondary">Kembali</a>
+        <a href="{{ route('admin.sertifikat.edit', $sertifikat->id_sertifikat) }}" class="btn btn-primary">Edit</a>
+    </div>
+@endsection

@@ -1,0 +1,286 @@
+        body {
+            font-family: 'Poppins', sans-serif;
+            margin: 0; padding: 0;
+            background: #f9f9fb;
+            color: #333;
+        }
+        a { text-decoration: none; }
+
+        /* Navbar */
+        .navbar1 {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 20px 60px;
+            background: white;
+            box-shadow: 0 1px 4px rgba(0,0,0,0.1);
+        }
+        .navbar1 .logo {
+            font-weight: 700;
+            font-size: 24px;
+            color: #2b4f92;
+            display: flex;
+            align-items: center;
+        }
+        .navbar1 .logo img {
+            height: 40px;
+            margin-right: 10px;
+        }
+        .navbar1 ul {
+            list-style: none;
+            display: flex;
+            gap: 25px;
+            margin: 0; padding: 0;
+            align-items: center;
+        }
+        .navbar1 ul li a {
+            color: #555;
+            font-weight: 500;
+            font-size: 16px;
+            transition: color 0.3s ease;
+        }
+        .navbar1 ul li a:hover {
+            color: #0abab5;;
+        }
+        .btn-primary {
+            background: #4AAEE0;
+            color: white;
+            padding: 10px 22px;
+            border-radius: 4px;
+            font-weight: 600;
+            box-shadow: 0 5px 10px #ea6c3daa;
+            transition: background 0.3s ease;
+        }
+        .btn-primary:hover {
+            background: #1aa29eff;
+            box-shadow: 0 5px 12px #0abab5;
+        }
+
+        /* Hero Section */
+        .hero {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 40px 60px;
+            background: #fef4e9;
+            position: relative;
+        }
+        .hero-text {
+            max-width: 30%;
+        }
+        .hero-text h1 {
+            font-size: 40px;
+            font-weight: 700;
+            line-height: 1.2;
+            margin-bottom: 20px;
+        }
+        .hero-text h1 .orange {
+            color: #0abab5;      /* Tiffany Blue */
+            font-style: bold;
+        }
+
+        .hero-text p {
+            color: #777;
+            font-size: 16px;
+            margin-bottom: 20px;
+        }
+        .hero-text .btn-primary {
+            margin-top: 10px;
+            display: inline-block;
+        }
+        .hero-img {
+            max-width: 40%;
+            position: relative;
+        }
+        .hero-img img {
+            width: 100%;
+            border-radius: 12px;
+            box-shadow: 0 8px 24px rgba(0,0,0,0.1);
+        }
+        /* Adding background shapes */
+        .hero .shape {
+            position: absolute;
+            border-radius: 50%;
+            background: #0abab5;
+            opacity: 0.3;
+            z-index: 0;
+        }
+        .shape1 {
+            width: 250px;
+            height: 250px;
+            top: 40px;
+            left: 300px;
+        }
+
+        /* About Section */
+        .about {
+            display: flex;
+            justify-content: space-between;
+            padding: 60px 60px;
+            align-items: center;
+            background: white;
+        }
+        .about-text {
+            width: 50%;
+        }
+        .about-text h2 {
+            font-weight: 700;
+            color: #2b4f92;
+            font-size: 28px;
+            margin-bottom: 15px;
+        }
+        .about-text p {
+            color: #555;
+            line-height: 1.5;
+            margin-bottom: 30px;
+        }
+        .key-points {
+            display: flex;
+            gap: 30px;
+            margin-bottom: 20px;
+        }
+        .key-point {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+        .key-point-icon {
+            color: #0abab5;
+            font-weight: 700;
+            font-size: 24px;
+        }
+        .key-point-text {
+            color: #666;
+        }
+        .about-button {
+            margin-top: 25px;
+        }
+        .about-button a {
+            padding: 12px 28px;
+            background: #0abab5;
+            color: white;
+            border-radius: 4px;
+            font-weight: 600;
+            box-shadow: 0 5px 10px #ea6c3daa;
+            transition: background 0.3s ease;
+        }
+        .about-button a:hover {
+            background: #0abab5;
+        }
+
+        /* About Image */
+        .about-img {
+            width: 40%;
+        }
+        .about-img img {
+            width: 100%;
+            border-radius: 12px;
+            box-shadow: 0 8px 24px rgba(0,0,0,0.1);
+        }
+
+        /* Services Section */
+        .services {
+            padding: 60px;
+            background: #f9f9fb;
+        }
+        .services h2 {
+            text-align: center;
+            font-size: 28px;
+            font-weight: 700;
+            color: #2b4f92;
+            margin-bottom: 40px;
+        }
+        .service-cards {
+            display: flex;
+            justify-content: center;
+            gap: 30px;
+            flex-wrap: wrap;
+        }
+        .service-card {
+            background: white;
+            padding: 20px;
+            border-radius: 10px;
+            width: 220px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+            text-align: center;
+            transition: box-shadow 0.3s ease;
+        }
+        .service-card:hover {
+            box-shadow: 0 8px 24px rgba(0,0,0,0.15);
+        }
+        .service-icon {
+            font-size: 36px;
+            color: #ea6c3d;
+            margin-bottom: 16px;
+        }
+        .service-title {
+            font-weight: 600;
+            margin-bottom: 12px;
+            color: #2b4f92;
+            font-size: 18px;
+        }
+        .service-desc {
+            font-size: 14px;
+            color: #666;
+        }
+
+        /* Video Tour Section */
+        .video-tour {
+            background: url('https://images.unsplash.com/photo-1504384308090-c894fdcc538d?auto=format&fit=crop&w=1350&q=80') no-repeat center center/cover;
+            height: 200px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-top: 40px;
+            position: relative;
+            border-radius: 12px;
+        }
+        .video-tour .overlay {
+            position: absolute;
+            top: 0; left: 0; right: 0; bottom: 0;
+            background-color: rgba(43, 79, 146, 0.7);
+            border-radius: 12px;
+        }
+        .video-tour-content {
+            position: relative;
+            color: white;
+            text-align: center;
+            z-index: 1;
+            font-weight: 600;
+        }
+        .video-tour button {
+            margin-top: 15px;
+            background: #ea6c3d;
+            border: none;
+            padding: 10px 24px;
+            border-radius: 4px;
+            color: white;
+            cursor: pointer;
+            font-size: 16px;
+            font-weight: 600;
+            box-shadow: 0 5px 10px #ea6c3daa;
+            transition: background 0.3s ease;
+        }
+        .video-tour button:hover {
+            background: #d45525;
+        }
+
+        /* Responsive */
+        @media(max-width: 992px) {
+            .hero, .about {
+                flex-direction: column;
+                padding: 40px 20px;
+            }
+            .hero-text, .about-text, .about-img, .hero-img {
+                max-width: 100%;
+                width: 100%;
+                text-align: center;
+            }
+            .hero-img img, .about-img img {
+                margin-top: 20px;
+            }
+            .service-cards {
+                flex-direction: column;
+                align-items: center;
+            }
+        }

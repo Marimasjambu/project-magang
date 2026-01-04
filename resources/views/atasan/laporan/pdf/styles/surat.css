@@ -1,0 +1,62 @@
+table {
+    font-size: 0.65rem;
+}
+
+.header {
+    height: 60px;
+    margin-bottom: 12px;
+}
+
+.logo-left,
+.logo-right {
+    width: 50px;
+}
+
+.title h2 {
+    font-size: 1.2rem;
+    margin: 3px 0;
+}
+
+.title p {
+    font-size: 0.85rem;
+    margin: 1px 0;
+}
+
+.col-no {
+    width: 25px;
+    max-width: 25px;
+    min-width: 25px;
+}
+
+.col-no-surat {
+    width: 75px;
+}
+
+.col-kategori {
+    width: 55px;
+}
+
+.col-tanggal {
+    width: 65px;
+}
+
+.col-pengirim {
+    width: 85px;
+}
+
+.col-penerima {
+    width: 85px;
+}
+
+.col-perihal {
+    width: auto;
+}
+
+.col-deskripsi {
+    width: auto;
+}
+
+th,
+td {
+    padding: 4px 3px;
+}
